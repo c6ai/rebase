@@ -35,7 +35,7 @@
 		"stream-browserify": "^3.0.0",
 		"stream-http": "^3.2.0",
 		"style-loader": "^3.3.1",
-		"svelte": "^3.32.3",
+		"svelte": "^5.55.0",
 		"svelte-check": "^1.1.35",
 		"svelte-check-plugin": "^1.0.2",
 		"svelte-loader": "^3.0.0",
@@ -47,7 +47,7 @@
 		"url": "^0.11.0",
 		"webpack": "^5.23.0",
 		"webpack-cli": "^4.5.0",
-		"webpack-dev-server": "^4.7.3"
+		"webpack-dev-server": "^5.2.3"
 	},
 	"dependencies": {
 		"@spruceid/rebase-client": "0.19.0",
